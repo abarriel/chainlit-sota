@@ -1,0 +1,6 @@
+chainlit>=2.9
+deepagents>=0.4
+langchain-anthropic>=0.3
+langchain-openai>=0.3
+python-dotenv>=1.0
+tavily-python>=0.5
